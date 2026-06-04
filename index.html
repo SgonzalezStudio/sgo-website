@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>S·González — Fotografía & Video Cinematográfico</title>
+  <meta name="description" content="S·González: Fotografía profesional y video cinematográfico premium. Historias que se sienten, imágenes que trascienden. Portfolio, servicios y contacto directo.">
+  <meta name="theme-color" content="#2563EB">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="S·González — Fotografía & Video Cinematográfico">
+  <meta property="og:description" content="Fotografía profesional y video cinematográfico premium. Trabajo directo, trato cercano, resultados extraordinarios.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/portfolio-1.jpg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sprat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/logos/isologo-transparente.png">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar" aria-label="Main navigation">
+    <a href="#hero" aria-label="S·González — Home">
+      <img
+        src="assets/logos/isologo-transparente.png"
+        alt="S·González Logo"
+        class="navbar__logo"
+        width="180"
+        height="48"
+      >
+    </a>
+
+    <div class="navbar__links" id="nav-links">
+      <a href="#portfolio" class="navbar__link" data-i18n="navPortfolio">Portafolio</a>
+      <a href="#services" class="navbar__link" data-i18n="navServices">Servicios</a>
+      <a href="#contact" class="navbar__link" data-i18n="navContact">Contacto</a>
+    </div>
+
+    <div style="display: flex; align-items: center; gap: var(--space-sm);">
+      <button class="navbar__lang-toggle" id="lang-toggle" aria-label="Switch language">EN</button>
+      <button class="navbar__hamburger" id="nav-hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <div class="hero__video-wrap">
+      <video
+        id="hero-video"
+        class="hero__video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+        poster="assets/images/reel-screenshot.jpg"
+      >
+        <source src="assets/videos/hero-reel.mp4" type="video/mp4">
+      </video>
+      <div class="hero__overlay"></div>
+    </div>
+
+    <div class="hero__content">
+      <h1 class="hero__headline">
+        <span data-i18n="heroPrefix">Historias que se</span>
+        <span class="morph-container" id="morph-container">
+          <span class="morph-word is-active" data-morph-es="sienten" data-morph-en="felt">sienten</span>
+          <span class="morph-word" data-morph-es="viven" data-morph-en="lived">viven</span>
+          <span class="morph-word" data-morph-es="recuerdan" data-morph-en="remembered">recuerdan</span>
+          <span class="morph-word" data-morph-es="conectan" data-morph-en="connect">conectan</span>
+        </span>
+      </h1>
+      <p class="hero__subheadline" data-i18n="heroSub">
+        Fotografía profesional y video cinematográfico que eleva tu marca, captura momentos irrepetibles y conecta con tu audiencia. Trabajo directo conmigo, sin intermediarios.
+      </p>
+      <div class="hero__cta-group" style="display: flex; gap: var(--space-md); justify-content: center; flex-wrap: wrap;">
+        <a href="#portfolio" class="btn btn--primary" data-i18n="heroCta1">Ver mi Trabajo</a>
+        <a href="#contact" class="btn btn--glass" data-i18n="heroCta2">Hablemos</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll-indicator" aria-hidden="true">
+      <span data-i18n="heroScroll">Scroll</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="6 9 12 15 18 9"></polyline>
+      </svg>
+    </div>
+  </section>
+
+
+  <!-- ========== PORTFOLIO — BLOQUE 1: CLIENTES ========== -->
+  <section class="section section--white" id="portfolio">
+    <div class="section__inner">
+      <header class="section-header scroll-reveal">
+        <span class="section-header__label" data-i18n="portfolioLabel">Portafolio</span>
+        <h2 class="section-header__title" data-i18n="portfolioTitle">Instantes & Historias <em style="color: var(--color-primary); font-style: italic;">Reales</em></h2>
+        <hr class="section-header__divider">
+        <p class="section-header__subtitle" data-i18n="portfolioSubtitle">Trabajos realizados para clientes reales. Cada proyecto es una colaboración donde la luz, la emoción y la dirección cinematográfica se unen para contar su historia.</p>
+      </header>
+
+      <div class="bento-grid">
+        <!-- Card 1 — Large -->
+        <article class="bento-grid__item portfolio-card" id="portfolio-card-1">
+          <img src="assets/images/portfolio-1.jpg" alt="Retrato con luz natural" class="portfolio-card__image" loading="lazy" width="800" height="600">
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__category" data-i18n="p1Cat">Retrato</span>
+            <h3 class="portfolio-card__title" data-i18n="p1Title">Luz Natural & Emoción</h3>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="bento-grid__item portfolio-card" id="portfolio-card-2">
+          <img src="assets/images/portfolio-2.jpg" alt="Sesión artística" class="portfolio-card__image" loading="lazy" width="800" height="600">
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__category" data-i18n="p2Cat">Sesión</span>
+            <h3 class="portfolio-card__title" data-i18n="p2Title">Mirada Artística</h3>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="bento-grid__item portfolio-card" id="portfolio-card-3">
+          <img src="assets/images/portfolio-8.jpg" alt="Bautizo y celebración" class="portfolio-card__image" loading="lazy" width="800" height="600">
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__category" data-i18n="p3Cat">Evento</span>
+            <h3 class="portfolio-card__title" data-i18n="p3Title">Fe & Celebración</h3>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="bento-grid__item portfolio-card" id="portfolio-card-4">
+          <img src="assets/images/portfolio-4.jpg" alt="Producto y marca" class="portfolio-card__image" loading="lazy" width="800" height="600">
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__category" data-i18n="p4Cat">Producto</span>
+            <h3 class="portfolio-card__title" data-i18n="p4Title">Identidad de Marca</h3>
+          </div>
+        </article>
+
+        <!-- Card 5 — Video -->
+        <article class="bento-grid__item portfolio-card portfolio-card--video" id="portfolio-card-video-1" data-video-src="assets/videos/hero-reel.mp4">
+          <img src="assets/images/reel-screenshot.jpg" alt="Reel cinematográfico" class="portfolio-card__image" loading="lazy" width="800" height="600">
+          <div class="portfolio-card__play">
+            <div class="portfolio-card__play-icon">
+              <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"></polygon></svg>
+            </div>
+          </div>
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__category" data-i18n="p5Cat">Video</span>
+            <h3 class="portfolio-card__title" data-i18n="p5Title">Reel Cinematográfico</h3>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="bento-grid__item portfolio-card" id="portfolio-card-6">
+          <img src="assets/images/portfolio-5.jpg" alt="Cobertura de evento" class="portfolio-card__image" loading="lazy" width="800" height="600">
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__category" data-i18n="p6Cat">Evento</span>
+            <h3 class="portfolio-card__title" data-i18n="p6Title">Momentos que Importan</h3>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== PORTFOLIO — BLOQUE 2: PERSONAL ========== -->
+  <section class="section section--light" id="personal">
+    <div class="section__inner">
+      <header class="section-header scroll-reveal">
+        <span class="section-header__label" data-i18n="personalLabel">Personal</span>
+        <h2 class="section-header__title" data-i18n="personalTitle">Mi Lente <em style="color: var(--color-primary); font-style: italic;">Libre</em></h2>
+        <hr class="section-header__divider">
+        <p class="section-header__subtitle" data-i18n="personalSubtitle">Más allá de los encargos. Estos son pedazos de mi vida, mi curiosidad y mi pasión por capturar lo que veo cuando nadie me encarga nada. Mi verdadera personalidad detrás de la cámara.</p>
+      </header>
+
+      <div class="personal-grid">
+        <article class="personal-grid__item portfolio-card" id="personal-card-1">
+          <img src="assets/images/personal-1.jpg" alt="Fotografía personal" class="portfolio-card__image" loading="lazy" width="800" height="600" style="min-block-size: 300px;">
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__category" data-i18n="pp1Cat">Exploración</span>
+            <h3 class="portfolio-card__title" data-i18n="pp1Title">Curiosidad Diaria</h3>
+          </div>
+        </article>
+
+        <article class="personal-grid__item portfolio-card" id="personal-card-2">
+          <img src="assets/images/personal-2.jpg" alt="Fotografía callejera" class="portfolio-card__image" loading="lazy" width="800" height="600" style="min-block-size: 300px;">
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__category" data-i18n="pp2Cat">Calle</span>
+            <h3 class="portfolio-card__title" data-i18n="pp2Title">Lo Inesperado</h3>
+          </div>
+        </article>
+
+        <article class="personal-grid__item portfolio-card" id="personal-card-3">
+          <img src="assets/images/personal-3.jpg" alt="Paisaje natural" class="portfolio-card__image" loading="lazy" width="800" height="600" style="min-block-size: 300px;">
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__category" data-i18n="pp3Cat">Naturaleza</span>
+            <h3 class="portfolio-card__title" data-i18n="pp3Title">Respiro & Calma</h3>
+          </div>
+        </article>
+
+        <article class="personal-grid__item portfolio-card" id="personal-card-4">
+          <img src="assets/images/personal-4.jpg" alt="Retrato personal" class="portfolio-card__image" loading="lazy" width="800" height="600" style="min-block-size: 300px;">
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__category" data-i18n="pp4Cat">Retrato</span>
+            <h3 class="portfolio-card__title" data-i18n="pp4Title">Conexiones Reales</h3>
+          </div>
+        </article>
+
+        <article class="personal-grid__item portfolio-card" id="personal-card-5">
+          <img src="assets/images/personal-5.jpg" alt="Momento capturado" class="portfolio-card__image" loading="lazy" width="800" height="600" style="min-block-size: 300px;">
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__category" data-i18n="pp5Cat">Instante</span>
+            <h3 class="portfolio-card__title" data-i18n="pp5Title">Pedazos de Vida</h3>
+          </div>
+        </article>
+
+        <article class="personal-grid__item portfolio-card" id="personal-card-6">
+          <img src="assets/images/personal-6.jpg" alt="Composición libre" class="portfolio-card__image" loading="lazy" width="800" height="600" style="min-block-size: 300px;">
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__category" data-i18n="pp6Cat">Libre</span>
+            <h3 class="portfolio-card__title" data-i18n="pp6Title">Sin Guion</h3>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== SERVICES SECTION ========== -->
+  <section class="section section--white" id="services">
+    <div class="section__inner">
+      <header class="section-header scroll-reveal">
+        <span class="section-header__label" data-i18n="servicesLabel">Servicios</span>
+        <h2 class="section-header__title" data-i18n="servicesTitle">Lo que <em style="color: var(--color-primary); font-style: italic;">hago</em></h2>
+        <hr class="section-header__divider">
+        <p class="section-header__subtitle" data-i18n="servicesSubtitle">Trabajo contigo directamente, de principio a fin. Sin intermediarios, sin equipos gigantes. Solo mi experiencia, mi ojo y mi compromiso total con tu proyecto.</p>
+      </header>
+
+      <div class="services-grid">
+        <article class="service-card" id="service-video">
+          <span class="service-card__number">01</span>
+          <h3 class="service-card__title" data-i18n="s1Title">Dirección & Producción de Video</h3>
+          <p class="service-card__description" data-i18n="s1Desc">Creo reels, cortometrajes y piezas audiovisuales con enfoque cinematográfico. Desde el concepto hasta la entrega final, cada frame está pensado para contar tu historia con intención y belleza.</p>
+        </article>
+
+        <article class="service-card" id="service-photo">
+          <span class="service-card__number">02</span>
+          <h3 class="service-card__title" data-i18n="s2Title">Fotografía & Retrato con Propósito</h3>
+          <p class="service-card__description" data-i18n="s2Desc">Sesiones personalizadas que van más allá de la pose. Capturo la esencia genuina de personas, marcas y proyectos con una mirada auténtica y composiciones que comunican.</p>
+        </article>
+
+        <article class="service-card" id="service-post">
+          <span class="service-card__number">03</span>
+          <h3 class="service-card__title" data-i18n="s3Title">Edición & Dirección Creativa</h3>
+          <p class="service-card__description" data-i18n="s3Desc">Postproducción meticulosa, colorización cinematográfica y dirección del concepto visual. Me aseguro de que cada pieza cuente una historia coherente y se sienta premium de principio a fin.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="section section--light" id="contact">
+    <div class="section__inner">
+      <div class="contact-layout">
+
+        <!-- Left: Info -->
+        <div class="scroll-reveal--left">
+          <header>
+            <span class="section-header__label" data-i18n="contactLabel">Contacto</span>
+            <h2 class="contact-info__headline" data-i18n="contactTitle">¿Listo para contar <em style="color: var(--color-primary);">tu historia</em>?</h2>
+          </header>
+          <p class="contact-info__text" data-i18n="contactText">
+            Cada proyecto comienza con una conversación. Cuéntame sobre tu visión y juntos crearemos algo extraordinario. Trabajo directamente contigo — sin intermediarios, sin complicaciones.
+          </p>
+
+          <div class="contact-info__channels">
+            <!-- Email -->
+            <a href="mailto:info@sgonzalez.online" class="contact-info__channel" id="contact-email-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <polyline points="22,7 12,13 2,7"></polyline>
+              </svg>
+              <span>info@sgonzalez.online</span>
+            </a>
+            <!-- WhatsApp -->
+            <a href="https://wa.me/50672973053?text=Hola%20S%C2%B7Gonz%C3%A1lez%2C%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20tus%20servicios%20de%20fotograf%C3%ADa%20y%20video.%20%C2%BFPodemos%20conversar%3F" target="_blank" rel="noopener noreferrer" class="contact-info__channel" id="contact-whatsapp-link">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+              <span data-i18n="contactWhatsapp">(+506) 7297-3053</span>
+            </a>
+          </div>
+
+          <a href="https://wa.me/50672973053?text=Hola%20S%C2%B7Gonz%C3%A1lez%2C%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20tus%20servicios%20de%20fotograf%C3%ADa%20y%20video.%20%C2%BFPodemos%20conversar%3F" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp" id="whatsapp-btn">
+            <svg viewBox="0 0 24 24">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            <span data-i18n="whatsappBtn">Escríbeme por WhatsApp</span>
+          </a>
+
+          <div class="contact-info__socials" style="margin-block-start: var(--space-lg);">
+            <a href="https://www.instagram.com/sgonzalez.studio/" target="_blank" rel="noopener noreferrer" class="contact-info__social-link" aria-label="Instagram" id="social-instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <form
+          class="contact-form scroll-reveal--right"
+          id="contact-form"
+          action="https://formspree.io/f/YOUR_FORM_ID"
+          method="POST"
+        >
+          <div class="form-field">
+            <label class="form-field__label" for="contact-name" data-i18n="formName">Nombre</label>
+            <input class="form-field__input" type="text" id="contact-name" name="name" required autocomplete="name" data-i18n-ph="formNamePh" placeholder="Tu nombre completo">
+          </div>
+
+          <div class="form-field">
+            <label class="form-field__label" for="contact-email" data-i18n="formEmail">Email</label>
+            <input class="form-field__input" type="email" id="contact-email" name="email" required autocomplete="email" data-i18n-ph="formEmailPh" placeholder="tu@email.com">
+          </div>
+
+          <div class="form-field">
+            <label class="form-field__label" for="contact-message" data-i18n="formMessage">Mensaje</label>
+            <textarea class="form-field__textarea" id="contact-message" name="message" required data-i18n-ph="formMsgPh" placeholder="Cuéntame sobre tu proyecto..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary" data-i18n="formSubmit" id="form-submit-btn">Enviar Mensaje</button>
+
+          <div id="form-status" class="form-status" aria-live="polite"></div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="footer__inner">
+      <img
+        src="assets/logos/isologo-transparente.png"
+        alt="S·González"
+        class="footer__logo"
+        width="140"
+        height="36"
+        loading="lazy"
+      >
+      <p class="footer__copy" data-i18n="footerCopy">© 2026 S·González. Todos los derechos reservados.</p>
+      <div class="footer__links">
+        <button class="footer__link" data-i18n="footerPrivacy" data-legal="privacy" id="btn-privacy">Privacidad</button>
+        <button class="footer__link" data-i18n="footerTerms" data-legal="terms" id="btn-terms">Términos</button>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ========== VIDEO MODAL ========== -->
+  <div class="video-modal" id="video-modal" aria-hidden="true">
+    <div class="video-modal__content">
+      <button class="video-modal__close" id="video-modal-close" aria-label="Cerrar video">✕</button>
+      <video class="video-modal__video" id="video-modal-player" controls muted loop preload="none">
+        <source src="" type="video/mp4">
+      </video>
+    </div>
+  </div>
+
+
+  <!-- ========== PRIVACY MODAL ========== -->
+  <div class="legal-modal" id="modal-privacy" aria-hidden="true">
+    <div class="legal-modal__content" style="position: relative;">
+      <button class="legal-modal__close" data-close-legal aria-label="Cerrar">✕</button>
+      <h2 data-i18n="privacyTitle">Política de Privacidad</h2>
+      <p data-i18n="privacyIntro">Tu privacidad es importante para mí. Esta política describe cómo manejo los datos personales que compartes conmigo a través de este sitio web.</p>
+      <h3 data-i18n="privacyCollectionTitle">Datos que Recopilo</h3>
+      <p data-i18n="privacyCollection">A través del formulario de contacto, recopilo únicamente tu nombre, correo electrónico y el mensaje que me envíes. Estos datos se utilizan exclusivamente para responder a tu consulta o solicitud de cotización.</p>
+      <h3 data-i18n="privacySharingTitle">Uso y Compartición</h3>
+      <p data-i18n="privacySharing">Tu información personal <strong>nunca se comparte, vende ni distribuye a terceros</strong>. Los datos enviados por el formulario de contacto se utilizan únicamente para comunicarme directamente contigo sobre cotizaciones y proyectos.</p>
+      <h3 data-i18n="privacyCookiesTitle">Cookies</h3>
+      <p data-i18n="privacyCookies">Este sitio web no utiliza cookies de rastreo ni herramientas de análisis de terceros. Tu navegación aquí es completamente privada.</p>
+      <h3 data-i18n="privacyContactTitle">Contacto</h3>
+      <p data-i18n="privacyContact">Si tienes preguntas sobre esta política, puedes escribirme a <a href="mailto:info@sgonzalez.online" style="color: var(--color-primary);">info@sgonzalez.online</a>.</p>
+    </div>
+  </div>
+
+
+  <!-- ========== TERMS MODAL ========== -->
+  <div class="legal-modal" id="modal-terms" aria-hidden="true">
+    <div class="legal-modal__content" style="position: relative;">
+      <button class="legal-modal__close" data-close-legal aria-label="Cerrar">✕</button>
+      <h2 data-i18n="termsTitle">Términos de Servicio</h2>
+      <p data-i18n="termsIntro">Al utilizar este sitio web y contratar mis servicios, aceptas los siguientes términos y condiciones.</p>
+      <h3 data-i18n="termsCopyrightTitle">Derechos de Autor</h3>
+      <p data-i18n="termsCopyright">Todas las fotografías, videos y contenido visual expuesto en este portafolio son propiedad intelectual de S·González. Su uso, reproducción o distribución sin autorización escrita está prohibido.</p>
+      <h3 data-i18n="termsSessionsTitle">Sesiones y Proyectos</h3>
+      <p data-i18n="termsSessions">Las sesiones de fotografía y producción de video se agendan bajo contrato previo. Antes de iniciar cualquier proyecto, se firma un acuerdo que detalla alcance, entregables, plazos y condiciones de pago.</p>
+      <h3 data-i18n="termsPaymentsTitle">Pagos y Cancelaciones</h3>
+      <p data-i18n="termsPayments">Los proyectos requieren un anticipo para confirmar la fecha. Las cancelaciones con menos de 48 horas de anticipación pueden estar sujetas a un cargo parcial según lo establecido en el contrato.</p>
+      <h3 data-i18n="termsUsageTitle">Uso del Material</h3>
+      <p data-i18n="termsUsage">El material entregado al cliente puede ser utilizado para sus fines acordados en el contrato. Me reservo el derecho de utilizar una selección de las imágenes y videos para mi portafolio y redes sociales, salvo acuerdo de confidencialidad.</p>
+      <h3 data-i18n="termsContactTitle">Contacto</h3>
+      <p data-i18n="termsContact">Para cualquier duda sobre estos términos, escríbeme a <a href="mailto:info@sgonzalez.online" style="color: var(--color-primary);">info@sgonzalez.online</a>.</p>
+    </div>
+  </div>
+
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
