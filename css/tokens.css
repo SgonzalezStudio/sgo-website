@@ -106,7 +106,7 @@
     --ui-glass-border: oklch(0.87 0.004 260 / 0.35);
     --ui-glass-blur: 20px;
 
-    --ui-navbar-height: clamp(3.5rem, 3rem + 2vw, 4.5rem);
+    --ui-navbar-height: clamp(6rem, 5rem + 3vw, 8rem);
     --ui-section-padding: var(--space-3xl) var(--space-lg);
 
     --ui-shadow-sm: 0 1px 3px oklch(0 0 0 / 0.06), 0 1px 2px oklch(0 0 0 / 0.04);

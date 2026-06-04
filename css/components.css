@@ -30,7 +30,7 @@
   }
 
   .navbar__logo {
-    block-size: 96px;
+    block-size: 140px;
     inline-size: auto;
     object-fit: contain;
     transition: opacity var(--duration-fast);
